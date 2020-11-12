@@ -16,9 +16,7 @@ This documentation assumes that you are using an FLX-712 card, on a Linux CentOS
    ```
    If there is no output, ensure the following: The card is powered correctly, there is a valid firmware flashed on the partitions.
 
-4. In order to program a different firmware to the FELIX, connect the JTAG programmer to the card, and the USB to a machine where you have Vivado Labs installed. (For further and in-depth description, please refer to the [User Manual's Firmware Programming section](https://atlas-project-felix.web.cern.ch/atlas-project-felix/user/felix-user-manual/versions/4.0.6/4_firmware_programming.html#_4_2_firmware_programming)!)
-
-5. Installing the driver has a well detailed explanation under User Manual's Driver Installation section.
+4. Installing the driver has a well detailed explanation under User Manual's Driver Installation section.
    Precisely, the FELIX driver needs `dkms` and `kernel-devel` installed on your system. After that, one can install the driver 4.5 with:
    ```
    wget https://atlas-project-felix.web.cern.ch/atlas-project-felix/user/dist/software/driver/tdaq_sw_for_Flx-4.5.0-2dkms.noarch.rpm
@@ -29,7 +27,11 @@ This documentation assumes that you are using an FLX-712 card, on a Linux CentOS
    sudo rpm -ivh tdaq_sw_for_Flx-4.5.0-2dkms.noarch.rpm
    sudo /etc/init.d/drivers_flx start
    ```
-   In case you want to stop the driver:
+   Check if the card recognized properly by the server:
    ```
-   /etc/init.d/drivers_flx stop
+   /etc/init.d/drivers_flx status
    ```
+   The driver has 3 main kernel modules: `io_rcc`, `cmem_rcc` and `flx`. All three needs to show meaningful output, without errors, on the 
+   status output.
+
+5. In order to program a different firmware to the FELIX, connect the JTAG programmer to the card, and the USB to a machine where you have Vivado Labs installed. (For further and in-depth description, please refer to the [User Manual's Firmware Programming section](https://atlas-project-felix.web.cern.ch/atlas-project-felix/user/felix-user-manual/versions/4.0.6/4_firmware_programming.html#_4_2_firmware_programming)!)
