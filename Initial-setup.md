@@ -4,7 +4,7 @@ Always ensure that the selected motherboard, CPU and chipset combination is comp
 This documentation assumes that you are using an FLX-712 card, on a Linux CentOS 7 operating system. (Instructions might differ for BNL-711 and VC709 boards. Testing with CentOS 8 is ongoing, there is no stable release yet.)
 
 ### Installation
-1. Connect FELIX-712 to a PCIe slot, which is at least Gen3 and x16
+1. As presented in the [User Manual's Card Installation section](https://atlas-project-felix.web.cern.ch/atlas-project-felix/user/felix-user-manual/versions/4.0.6/3_hardware_setup.html#subsec:bnl711install), connect the FELIX-712 to a PCIe slot, which is at least Gen3 and x16.
 
 2. The card requires 12V auxiliary power, connected from either the power supply unit (PSU), or directly from the motherboard. This is typically the same cable that feeds power for GPUs. Always check your motherboard's user-manual, as many vendors have proprietary pinouts on the motherboard side! (E.g.: The Supermicro boards usually need this particular cable: SM CBL-PWEX-0665 Pcle 8pinfe )
 
@@ -16,7 +16,7 @@ This documentation assumes that you are using an FLX-712 card, on a Linux CentOS
    ```
    If there is no output, ensure the following: The card is powered correctly, there is a valid firmware flashed on the partitions.
 
-4. Installing the driver has a well detailed explanation under User Manual's Driver Installation section.
+4. Installing the driver has a well detailed explanation under [User Manual's Driver Installation section](https://atlas-project-felix.web.cern.ch/atlas-project-felix/user/felix-user-manual/versions/4.0.6/5_software_installation.html#_5_2_1_driver_rpm_installation_instructions) User Manual's Driver Installation section.
    Precisely, the FELIX driver needs `dkms` and `kernel-devel` installed on your system. After that, one can install the driver 4.5 with:
    ```
    wget https://atlas-project-felix.web.cern.ch/atlas-project-felix/user/dist/software/driver/tdaq_sw_for_Flx-4.5.0-2dkms.noarch.rpm
