@@ -5,6 +5,7 @@ The functional elements are seen on the following DFD. Color codes indicate the 
 ![functional-elements](https://cernbox.cern.ch/index.php/s/YmXmHC7LpsCjGjT/download)
 
 ## Domains
-Individual domains represent a substantially different path of the raw data, including some sort of data interpretation, transformation, formatting, or buffering. Functional elements marked with __italicized__ text.
+Individual domains represent a substantially different path of the raw data, including some sort of data interpretation, transformation, formatting, or buffering. Functional elements marked with _italicized_ text.
 
-1. **Trigger Primitive (TP) handling domain**: The readout is responsible for __generating trigger primitives__ from raw data, and __format__ these TPs to the agreed data-format. After this, the TPs can be __buffered__ and __streamed__ for other subsystems (most importantly, to Dataselection).
+1. **Trigger Primitive (TP) handling domain**: The readout is responsible for _generating trigger primitives_ from raw data, and _format_ these TPs to the agreed data-format. After this, the TPs can be _buffered_ and _streamed_ for other subsystems (most importantly, to Dataselection).
+2. **Raw Streaming domain**: The readout needs to interpret raw data and find possible problems and errors with and withing data (e.g.: timestamp continuity violation, data integrity, invalid headers, front-end specific error flags).
