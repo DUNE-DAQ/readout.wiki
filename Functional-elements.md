@@ -13,4 +13,4 @@ Individual domains represent a substantially different path of the raw data, inc
 4. **Recorded Data domain** (**Input**: raw data, "record" requests, **Output**: recorded data, metadata of data store, transfer acknowledgements and notifications): In case of a `record(O(seconds))` request, data from the latency buffer 
 
 ## Definitions
-1. Latency Buffer: A container that temporarily stores the raw data, and ensures certain attributes that makes data lookup or search possible. 
+1. Latency Buffer: A container that temporarily stores the raw data, and has certain attributes that ensures search-ability based on a lookup criteria. A notable example for this, is the lookup based on the timestamp, where the timestamp can be converted to an exact position in the buffer if the "timestamp continuity" attribute is ensured in the buffer.
